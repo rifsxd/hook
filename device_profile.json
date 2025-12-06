@@ -1,0 +1,14 @@
+{
+  "manufacturer": "asus",
+  "brand": "asus",
+  "product": "WW_AI2401",
+  "device": "AI2401",
+  "model": "ASUS_AI2401",
+  "hardware": "qcom",
+  "board": "",
+  "bootloader": "",
+  "refresh_rate": "165",
+  "user": "",
+  "host": "",
+  "fingerprint": "asus/WW_AI2401/AI2401:13/TQ3A.230705.001/230705:user/release-keys"
+}
